@@ -17,7 +17,7 @@ I work on ecommerce at scale and I am building SmritiKosha in my spare time.
 
 ## About me  
 
-💼 Senior Product Owner in digital and ecommerce with more than sixteen years of experience  
+💼 Senior Product Owner in digital and ecommerce (Checkout and Payments) with more than sixteen years of experience  
 🚀 Won an AI hackathon at adidas  
 📱 Previously Product Owner for the Volkswagen mobile app with millions of active users  
 🤝 Comfortable working with engineering, design, data, and business teams  
