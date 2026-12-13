@@ -19,7 +19,7 @@ I work on ecommerce at scale, and in my spare time I build things with AI, like 
 
 💼 Product Lead, Agentic Commerce, with 17+ years in digital product and ecommerce (checkout and payments)  
 🏆 Won an AI hackathon at adidas  
-🎮 Two Devpost hackathons entered: WebMCP (September 2026) and Reddit's Game of the Day (December 2026)  
+🎮 Three hackathons this quarter: WebMCP (September 2026), Reddit's Game of the Day (December 2026), and Open Agentic Web (December 2026)
 🔌 Built a ChatGPT plugin  
 📱 Previously Product Owner for the Volkswagen mobile app, with millions of active users  
 🤝 Comfortable working with engineering, design, data and business teams  
@@ -28,6 +28,11 @@ I work on ecommerce at scale, and in my spare time I build things with AI, like 
 ---
 
 ## Recent builds  
+
+### Atelier
+🪑 Open agentic furniture shop where agents negotiate and humans approve
+🧪 WebMCP tools, consent-based peer loading, agent identity, BYOK routing and eval checks
+🔗 [Live demo](https://ajeesh1987.github.io/open-agentic-atelier/) · [Code](https://github.com/ajeesh1987/open-agentic-atelier)
 
 ### Velvet Rope  
 🎩 A daily deduction game that lives inside a Reddit post: a bouncer follows a secret rule, and you work out why guests get in  
