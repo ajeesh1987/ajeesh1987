@@ -19,8 +19,7 @@ I work on ecommerce at scale, and in my spare time I build things with AI, like 
 
 💼 Product Lead, Agentic Commerce, with 17+ years in digital product and ecommerce (checkout and payments)  
 🏆 Won an AI hackathon at adidas  
-🎮 Three hackathons this year: WebMCP (September 2026), Reddit's Game of the Day (December 2026), and Open Agentic Web (December 2026)
-
+🎮 Three hackathons this year: WebMCP (Sep2026), Reddit's Game of the Day (Dec2026), and Open Agentic Web (December2026)
 🔌 Built a ChatGPT plugin  
 📱 Previously Product Owner for the Volkswagen mobile app, with millions of active users  
 🤝 Comfortable working with engineering, design, data and business teams  
